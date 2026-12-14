@@ -3,7 +3,7 @@
 # pelo digest da imagem; pgTAP 1.3.4 e pg_prove 3.37 do apt do PGDG. Para atualizar, troque a tag e o digest juntos
 # (docker buildx imagetools inspect pgvector/pgvector:<tag>) e as versões do apt (apt-cache policy dentro da imagem),
 # rode o make test inteiro e registre as versões novas na docs/016.
-FROM pgvector/pgvector:0.8.7-pg18-bookworm@sha256:38681dc6eaf55308e2a4c6de392d131652dcfac70e1263e35cd9b5ea3fe39782
+FROM pgvector/pgvector:1.0.0-pg18-bookworm@sha256:a4ef0e037c156e06c65a59e5633ef42cb70bf7c4008a48b2d36ebad76aa34784
 
 RUN apt-get update \
  && apt-get install -y --no-install-recommends \
